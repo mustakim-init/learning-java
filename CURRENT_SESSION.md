@@ -60,8 +60,22 @@
 
 ---
 
+### 🎨 Assignment Support — Setup 01 Home-Task Flowcharts (2026-10-28)
+- Assignment PDF: `refs/Assignment 01- Introduction to Flowcharts and Java Programming.pdf` (text extracted; flowchart home tasks = 5).
+- Generated print-ready A4 pages in `visuals/hometask_flowcharts/` (HT_Q1..Q5.png + combined PDF) from `visuals/hometask_flowcharts.py`.
+- Standard notation (oval/parallelogram/rectangle), sequence-only; geometry formulas solved from Fig 2/Fig 3 (green = πa²−c², red = a²−πr², r=a/2).
+- Student hand-draws these onto A4 from the PNG/PDF guides.
+
 ### 🎯 Exact Next Action for ANY AI Agent
 1. New master prompt active (lesson loop: Orient -> Teach cards -> Consolidate -> Test -> Review). M2_L1 stays completed (concepts demonstrated hands-on); apply the full loop from M2_L2 onward.
 2. Start **M2_L2: Data Types** with Phase A (Orient): goal + terms + one review question.
 3. Course cuts: `refs/md/course/variables.cr.md`, `variables.hf.md`, `variables.li.md`. Answer key fixed: HF p.52 exercise legal = 3,4,5,6,8,9,10.
-4. M1_L3 backfill in progress: Card 1 (print vs println) done — ran PrintDemo, predicted the merged-line output correctly.
+4. M1_L3 backfill (roadmap v4.0.0 delta) DONE 2026-10-31: 4 cards + 5-question test passed (one lost try on println-newline semantics; keyword/case re-test clean 3/3). progress.json + PROGRESS.md synced. NEXT: start M2_L2 Data Types (Phase A Orient) per v4 roadmap.
+
+### 📝 Assignment Support — Assignment 05 String Home Tasks (2026-12-15)
+- Source: `varsity stuff/lab assignments/Assignment 05- String.docx` (+ `.md`); only Home Tasks need submission (5 coding + 2 tracing).
+- Solutions in `varsity stuff/lab assignments/Assignment 05 - Home Tasks/`: `HomeTask1.java`..`HomeTask5.java`, `HWTracing02.java`, `tracing1.java`, plus `Home_Tasks_Answers.md` (explanations, sample runs, tracing tables).
+- Constraints followed: basic Java only (Scanner, loops, if/else, charAt/length/indexOf/trim/toUpperCase/toLowerCase, no arrays/StringBuilder/regex/helper methods). All 5 programs compiled and verified against every sample case; both tracing outputs verified by running.
+- Q4 assumption: no separate sentiment keyword list exists in the paper; 2-line output follows the 3 samples (supporter line + close/destroy/unclear-sentiment line).
+- Submission txt ready: `Assignment 05 - Home Tasks/Assignment 05_1000063550_Mustakim Ahmed.txt` (per `README.docx`: `//Task N` comment before each code block, header has Name/ID/Section 06, CRLF, UTF-8).
+- NEXT for this thread: student can hand-copy Q6/Q7 tracing tables and submit code via the Google Form.

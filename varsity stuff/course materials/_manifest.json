@@ -1,0 +1,1708 @@
+{
+  "course_id": "course-v1:buX+CSE110+2026_Fall",
+  "units": [
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@html+block@1f59a47fd393403984fe5876d7a09b60",
+      "type": "html",
+      "title": "Slack workspace link",
+      "path": [
+        "Important Links and Info",
+        "Slack Workspace Join [Mandatory]",
+        "Slack workspace of CSE110"
+      ],
+      "base": "Slack workspace link",
+      "files": [
+        "Important Links and Info\\Slack Workspace Join [Mandatory]\\Slack workspace link.md"
+      ],
+      "links": [
+        {
+          "attr": "a:href",
+          "url": "https://join.slack.com/t/cse110fall2026/signup"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@html+block@122b21295dd14d6ca5615c45e6632569",
+      "type": "html",
+      "title": "Text",
+      "path": [
+        "Important Links and Info",
+        "Theory information [All Sections]",
+        "CSE110 Theory informations"
+      ],
+      "base": "CSE110 Theory informations",
+      "files": [
+        "Important Links and Info\\Theory information [All Sections]\\CSE110TheoryInformationFall-26.xlsx",
+        "Important Links and Info\\Theory information [All Sections]\\CSE110 Theory informations.md"
+      ],
+      "links": [
+        {
+          "attr": "a:href",
+          "url": "https://docs.google.com/spreadsheets/d/1HhMoEG1fOBtpfnlFVr74m1uWmvIn8IE1YwHhwwQcMWM/edit?usp=sharing"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@6cc70383e544459b826016ec1dcd45ab",
+      "type": "video",
+      "title": "Step-by-Step Guide: Installing Java JDK, Dr Java and JRE | Bangla Tutorial",
+      "path": [
+        "Important Links and Info",
+        "Installing IDE",
+        "Installing JDK and Dr Java"
+      ],
+      "base": "Installing JDK and Dr Java",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "Gss9sL3Q-8s",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=Gss9sL3Q-8s"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@html+block@ef68ff630b6543d2a0b15654e32f2788",
+      "type": "html",
+      "title": "Text",
+      "path": [
+        "Important Links and Info",
+        "Reference Books",
+        "Books"
+      ],
+      "base": "Books",
+      "files": [
+        "Important Links and Info\\Reference Books\\Books.md"
+      ],
+      "links": [
+        {
+          "attr": "a:href",
+          "url": "https://drive.google.com/drive/folders/1fifYgKC2mr8G1Pjf8pRE6Z5lCv-324uN?usp=sharing"
+        }
+      ],
+      "videos": [],
+      "folder_listings": [
+        {
+          "folder_url": "https://drive.google.com/drive/folders/1fifYgKC2mr8G1Pjf8pRE6Z5lCv-324uN?usp=sharing",
+          "entries": [
+            {
+              "title": "1_Java The Complete Reference, 12E (Herbert Schildt).pdf",
+              "url": "https://drive.google.com/file/d/15Mt_qhxXUvD44LDa_cjoKO9UvULzspzv/view?usp=drive_web"
+            },
+            {
+              "title": "2_Head First Java, 3E (Kathy Sierra, Bert Bates, and Trisha Gee).pdf",
+              "url": "https://drive.google.com/file/d/1yvrc7VX8o8GIo-Mypb76CPE09y0sSEOO/view?usp=drive_web"
+            },
+            {
+              "title": "3_Introduction to Java Programming and Data Structures, -- Y_ Daniel Liang -- 12, 2020 -- Pearson -- 9780136520238 -- 5f422edb973ce8e5365672c5873cc973 -- Anna’s Archive-1.pdf",
+              "url": "https://drive.google.com/file/d/18sKt99e_xL7-OYsj8HLMPhLGIfPN6q67/view?usp=drive_web"
+            },
+            {
+              "title": "CSE110 Topic Wise Mapping",
+              "url": "https://drive.google.com/file/d/16pFW_iQNcq6rSmK0cSuQrREHT8-jKKlJ/view?usp=drive_web"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@f93b0a016cc04757afd23fbd688dfe4c",
+      "type": "google-document",
+      "title": "CSE110 Course Outline",
+      "path": [
+        "Module 1: Flowchart",
+        "Introduction to CSE110",
+        "Details about the course"
+      ],
+      "base": "CSE110 Course Outline",
+      "files": [
+        "Module 01 Flowchart\\Introduction to CSE110\\CSE110 Course Outline.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/document/d/e/2PACX-1vTROY3z_60yhXfp7YHP2iUmPTcLJ2boXqQ6l1MMm5yC-kucCwmr1NFU1tmk6wKJ7cSyCnWHXOms3e16/pub?embedded=true"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@9593b84111564d978f32f60f72017a93",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 1: Flowchart",
+        "Slide",
+        "Flowchart"
+      ],
+      "base": "Flowchart",
+      "files": [
+        "Module 01 Flowchart\\Slide\\Flowchart.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQK8TeT0AVd4CUUW6bDAD8h6SEyeCU5dq1WI0EFaMjOYC8lDYMKcwdZREVLmG07FM7Y7BtOQESbmBkx/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@5511e681290642de98f7962807843a17",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 1: Flowchart",
+        "Concise Notes",
+        "Flowchart"
+      ],
+      "base": "Flowchart",
+      "files": [
+        "Module 01 Flowchart\\Concise Notes\\1_Flowchart_Construction.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1RDUyax9QCe9sEox0bWDAaNyxzA3eXIhX/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@f6764eeab6d24844b7cbe8135f410f44",
+      "type": "video",
+      "title": "L1 | Java Variables Simplified: Essential Concepts in Bangla",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Variable",
+        "Lecture VIdeo"
+      ],
+      "base": "Lecture VIdeo",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "hBg3njn56Z0",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=hBg3njn56Z0"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@194963125f2047e3bd3f49d2d22b54fe",
+      "type": "video",
+      "title": "L2 | Understanding Java Data Types: A Comprehensive Bangla Tutorial",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Data type",
+        "Lecture Video"
+      ],
+      "base": "Lecture Video Bangla",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "9Ir_l9AlUSo",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=9Ir_l9AlUSo"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@3f1b9b21cadc4cda8e74d352705d7f37",
+      "type": "video",
+      "title": "English Trial – Variables, Data Types, and Print Statements Explain",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Data type",
+        "Lecture Video"
+      ],
+      "base": "Lecture Video English",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "v_RVTA6D4aI",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=v_RVTA6D4aI"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@178f12772ad64febb32b1404ddf2c5ff",
+      "type": "video",
+      "title": "Intro to Data Types in Java | Java English Version",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Data type",
+        "Lecture Video"
+      ],
+      "base": "Lecture Video English",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "vyFG4OgNHfI",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=vyFG4OgNHfI"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@4ca7416f6bd94058b412859db216dd22",
+      "type": "video",
+      "title": "L3 | Java Print Statements and Comments: A Complete Bangla Tutorial",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Printing & Comments",
+        "Lecture Video"
+      ],
+      "base": "Lecture Video",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "jhB9OItCQ8s",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=jhB9OItCQ8s"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@2d3b9f077cb84af194501a595c34389b",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Slide",
+        "Variable, Data type"
+      ],
+      "base": "Variable, Data type",
+      "files": [
+        "Module 02 Variables & Data types\\Slide\\Variable, Data type.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vSQ-OVkJ2xFj2UPvfQ3VwRpxnzHASXXweNMjvVx-_4oUBg1SlSSjrHawbLzRpdlr161H_-2SMj99wGK/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@b5c14fc7975242339f6aa74445e29b3d",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Slide",
+        "Intro to Java"
+      ],
+      "base": "Intro to Java",
+      "files": [
+        "Module 02 Variables & Data types\\Slide\\Intro to Java.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQXBIRlXmzE0juD5-8rq8LDmdNelQQwOLscJ6H-UW7Y0l5g3N8u1B8bm6dBqrP3n5zbz8p4PO8X55FB/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@a425adf084b34ee189b4fdc518d7c349",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Concise Notes",
+        "Variable, Data type"
+      ],
+      "base": "Variable, Data type",
+      "files": [
+        "Module 02 Variables & Data types\\Concise Notes\\2_Variables_and_Datatypes.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1jGDIzDqni4yHp30DzT7qKTjYKqarMw0u/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@64e51c98b8c4438092e3d5be8e3e477a",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 2: Variables & Data types",
+        "Concise Notes",
+        "Intro to Java"
+      ],
+      "base": "Intro to Java",
+      "files": [
+        "Module 02 Variables & Data types\\Concise Notes\\4_Intro_to_Java.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1vTqT24YdyybQZUq1VOPPRyZYXz9XH45e/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@04315587410e4ee7b800032203a2f4ef",
+      "type": "video",
+      "title": "L4 | Java Operator Mastery: Arithmetic Operators Explained Bangla Tutorial",
+      "path": [
+        "Module 3: Operators",
+        "Operators",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "AGvVlduEbkY",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=AGvVlduEbkY"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@6cab34975808446f9a095700148de44f",
+      "type": "video",
+      "title": "L5 | Java Operator Mastery: Logical Operators Explained Bangla Tutorial",
+      "path": [
+        "Module 3: Operators",
+        "Operators",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "IA9WnoX3tr0",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=IA9WnoX3tr0"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@42ea08e6cc2f4908b37417351a97be78",
+      "type": "video",
+      "title": "L6 | Java Operator Mastery: Increment & Decrement Explained Bangla Tutorial | Prefix | Postfix",
+      "path": [
+        "Module 3: Operators",
+        "Operators",
+        "Lecture Video 3"
+      ],
+      "base": "Lecture Video 3",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "wYWrczTPu5c",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=wYWrczTPu5c"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@65fd1303431446fea6d540b3008ddb35",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 3: Operators",
+        "Concise Notes",
+        "Operators"
+      ],
+      "base": "Operators",
+      "files": [
+        "Module 03 Operators\\Concise Notes\\3_Operators.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1lOyE3mhcICQ32Bq6Rj_34aBefz9Pf_uq/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@86774ac482274c5b80e4f4e1ef29f3f8",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 3: Operators",
+        "Slide",
+        "Operators"
+      ],
+      "base": "Operators",
+      "files": [
+        "Module 03 Operators\\Slide\\Operators.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQ3ff6S3D-6qmCppqxVH4YRKd9iOHwu4V1S1YRCIB2YO0hbHvJAIa3VbCVsqLz6AD3lVzoNM8wFi5ve/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@57dec38b4b3f4a47aad5e2bf46f8d7b4",
+      "type": "video",
+      "title": "L7 | Mastering User Input in Java: Scanner Class Explained Bangla Tutorial",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "User Input",
+        "Lecture Video"
+      ],
+      "base": "Lecture Video Bangla",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "3qGAlvnlBqA",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=3qGAlvnlBqA"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@d85539df4a9a414aadb1ee49ebedbb67",
+      "type": "video",
+      "title": "English Trial – Introduction to User Input Handling",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "User Input",
+        "Lecture Video"
+      ],
+      "base": "Lecture Video English",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "2AuuWXnlV1A",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=2AuuWXnlV1A"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@3648bed1add24a9caabe10c475c411cc",
+      "type": "video",
+      "title": "L8 | Mastering Java Errors: Syntax, Runtime, and Logical Errors Bangla Tutorial",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "Errors in Java",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "IjNKXJAMXF4",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=IjNKXJAMXF4"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@af171482261c4115923ffeea5da6a5e3",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "Concise Notes",
+        "User Input"
+      ],
+      "base": "User Input",
+      "files": [
+        "Module 04 User Input & Errors in Java\\Concise Notes\\5_User_Input.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1CwrsnBLJ10zMwSPleiikEeRCH7xao1r8/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@9522dff033174df29417804ede18cc3f",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "Concise Notes",
+        "Errors in Java"
+      ],
+      "base": "Errors in Java",
+      "files": [
+        "Module 04 User Input & Errors in Java\\Concise Notes\\6_Understanding_Errors.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1OU-5ac1jx6j5vOLhtS137N2osVBC-Ehl/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@3dd69e1f107d40a88d8c79604055547e",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "Slide",
+        "User Input"
+      ],
+      "base": "User Input",
+      "files": [
+        "Module 04 User Input & Errors in Java\\Slide\\User Input.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vTsMNbETdJuytrRJx_E7xK1vvOoPfwf5MzTyd6kK_tYdeseDILDQ_ttmmQNf69M3Cm4jBgZtYrRu2sB/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@3f146add559b46e0bc0d9330b6e43f9e",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 4: User Input & Errors in Java",
+        "Slide",
+        "Errors in Java"
+      ],
+      "base": "Errors in Java",
+      "files": [
+        "Module 04 User Input & Errors in Java\\Slide\\Errors in Java.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vRvRrsPLFxq5YyK7_p72ZHF_1at82GBtWiOGe27jBfyMMeiddlgFQKzA1g08QmHaupYg3-bZSCiyyNn/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@7792222e8df14cd5be6a0744062d73a0",
+      "type": "video",
+      "title": "L9 | Mastering Java Control Flow: If, Else, and Else If Statements Basics Bangla Tutorial",
+      "path": [
+        "Module 5: Branching",
+        "Conditional Statements",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "cRW7cIoYyfY",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=cRW7cIoYyfY"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@fb0de534816541ae90a8c83615c3e6fd",
+      "type": "video",
+      "title": "L10 | Mastering Java Control Flow: If, Else, and Else If Statements Advanced Bangla Tutorial",
+      "path": [
+        "Module 5: Branching",
+        "Conditional Statements",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "nSOIssSHk2Y",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=nSOIssSHk2Y"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@6b15dd10c53d4577b99fc3450da0be7f",
+      "type": "video",
+      "title": "L11 | Mastering Java Control Flow: Nested If, Else, and Else If Statements Bangla Tutorial",
+      "path": [
+        "Module 5: Branching",
+        "Conditional Statements",
+        "Lecture Video 3"
+      ],
+      "base": "Lecture Video 3",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "q9a-v7eL9I8",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=q9a-v7eL9I8"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@391e9f512084406f9f604ee7090b3856",
+      "type": "google-document",
+      "title": "Branching",
+      "path": [
+        "Module 5: Branching",
+        "Concise Notes",
+        "Notes on Branching"
+      ],
+      "base": "Branching",
+      "files": [
+        "Module 05 Branching\\Concise Notes\\7_Decision_Making.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/14-EYAR841sfVJrXWnlAI2qx6zTJ2IYu7/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@97a1bf1a2e4c4c94a5cd833312ef4b60",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 5: Branching",
+        "Slide",
+        "Branching"
+      ],
+      "base": "Branching",
+      "files": [
+        "Module 05 Branching\\Slide\\Branching.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vTH5IhXJN5ffoVZ1YPokvfSn7IlScsYVFaJvB0fQTvv9bFLHpGB-EN43Se9QwnscH6nGepfvlf0d_TX/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@34b8d69d60d24f2284b879222e2d4905",
+      "type": "video",
+      "title": "L12 | Mastering Java Loops: While Loop Explained Bangla Tutorial",
+      "path": [
+        "Module 6: Iterations",
+        "While loops",
+        "Lecture Video 1"
+      ],
+      "base": "While loop",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "AEO7Xu8MTL0",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=AEO7Xu8MTL0"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@a55dc0aacd974924a9422ee0135af4ea",
+      "type": "video",
+      "title": "L13 | Mastering Java Loops: For Loop Explained Bangla Tutorial",
+      "path": [
+        "Module 6: Iterations",
+        "For loops",
+        "Lecture Video 1"
+      ],
+      "base": "For Loop",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "ar_hJukysUQ",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=ar_hJukysUQ"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@3270331a9ba7405da65ebfec82f6bcee",
+      "type": "video",
+      "title": "L14 | Problem Solving in Java: Find the Largest of 5 Numbers Bangla Tutorial",
+      "path": [
+        "Module 6: Iterations",
+        "For loops",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "l-OxTUax2es",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=l-OxTUax2es"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@eed2fa0dd7624b3992ae721ffd734a0d",
+      "type": "google-document",
+      "title": "Iteration",
+      "path": [
+        "Module 6: Iterations",
+        "Concise Notes",
+        "Notes on Iteration"
+      ],
+      "base": "Iteration",
+      "files": [
+        "Module 06 Iterations\\Concise Notes\\8_Loops.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/18dtnfS3F19Mv8oywwha0Pi279UV3PS_6/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@b9f01615da9140c6955f31760f0853f6",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 6: Iterations",
+        "Slide",
+        "While"
+      ],
+      "base": "While",
+      "files": [
+        "Module 06 Iterations\\Slide\\While.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQHSdDDS_iQqCI0loWFB2uC5HuyxpUSlIrMtorvwC5ET6WZPhtSNH3xmiuXaAHYBhCKndWPdx1Q3ZUC/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@9e28b479b7d64c739cd48ea479ad69df",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 6: Iterations",
+        "Slide",
+        "For"
+      ],
+      "base": "For",
+      "files": [
+        "Module 06 Iterations\\Slide\\For.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vSR1xYPUuFeF5fvZaMyfU7f5Itrq52jVqgtNiU1A47Jfl7suxYyvOJU3xrxsElI8IJj60gWN_LFobpk/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@6d66f50d0e5245638a1908c407680d59",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 6: Iterations",
+        "Slide",
+        "Nested Loop"
+      ],
+      "base": "Nested Loop",
+      "files": [
+        "Module 06 Iterations\\Slide\\Nested Loop.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vRqiYVa94EiFyoBR7UOtaHorQ2RWYUbVQRQMWXmUS_xygA8ryysLl6_HLNX7WDaqPC5YQdUcyRmJiIm/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@57d7666647f64cd8af829e5960e737bf",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 6: Iterations",
+        "Slide",
+        "Break, Continue"
+      ],
+      "base": "Break, Continue",
+      "files": [
+        "Module 06 Iterations\\Slide\\Break, Continue.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQ_EX55fRQiwmlJPxDDZZFC5tk2LCfqb19-WHsrOXQFBBzHXBxh2JEN5J-scuZIqKY2__kqmQQfwfJ5/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@794cded7c01d4641bada7d62882a60a3",
+      "type": "video",
+      "title": "L15 | Mastering Java Loops: Nested Loop Explained Bangla Tutorial",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Nested Loops",
+        "Lecture Video 1 (Nested Loop)"
+      ],
+      "base": "for loops part II",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "iUKWGfnnLYM",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=iUKWGfnnLYM"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@258973af79e0437b84494331d5551f1c",
+      "type": "video",
+      "title": "L16 | Problem Solving in Java: Simple Pattern Print Bangla Tutorial",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Nested Loops",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "b1MkQ8hUsQ0",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=b1MkQ8hUsQ0"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@42e36fb39fbe42f7bc293a4bea6f7c21",
+      "type": "video",
+      "title": "L17 | Mastering Java Loops: Break and Continue Explained Bangla Tutorial",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Nested Loops",
+        "Lecture Video 3 (Break, Continue)"
+      ],
+      "base": "Lecture Video 3 (Break, Continue)",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "1yw1RmzRvxc",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=1yw1RmzRvxc"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@0c743f4e51454d9589a5cb4f368ca536",
+      "type": "google-document",
+      "title": "Iteration",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Concise Notes",
+        "Notes on Iteration"
+      ],
+      "base": "Iteration",
+      "files": [
+        "Module 07 Iterations (Nested)\\Concise Notes\\8_Loops.md"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/18dtnfS3F19Mv8oywwha0Pi279UV3PS_6/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@90ac623526ff452fb10481389b45d7ae",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Slide",
+        "While"
+      ],
+      "base": "While",
+      "files": [
+        "Module 07 Iterations (Nested)\\Slide\\While.md"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQHSdDDS_iQqCI0loWFB2uC5HuyxpUSlIrMtorvwC5ET6WZPhtSNH3xmiuXaAHYBhCKndWPdx1Q3ZUC/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@f168d2da820d414ba9c8665249888052",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Slide",
+        "For"
+      ],
+      "base": "For",
+      "files": [
+        "Module 07 Iterations (Nested)\\Slide\\For.md"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vSR1xYPUuFeF5fvZaMyfU7f5Itrq52jVqgtNiU1A47Jfl7suxYyvOJU3xrxsElI8IJj60gWN_LFobpk/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@72ff067a373e4a049f8f7b45ecd83aae",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Slide",
+        "Nested Loop"
+      ],
+      "base": "Nested Loop",
+      "files": [
+        "Module 07 Iterations (Nested)\\Slide\\Nested Loop.md"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vRqiYVa94EiFyoBR7UOtaHorQ2RWYUbVQRQMWXmUS_xygA8ryysLl6_HLNX7WDaqPC5YQdUcyRmJiIm/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@8f2b7ed4e5494a079573e5f8b1198560",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 7: Iterations (Nested)",
+        "Slide",
+        "Break, Continue"
+      ],
+      "base": "Break, Continue",
+      "files": [
+        "Module 07 Iterations (Nested)\\Slide\\Break, Continue.md"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQ_EX55fRQiwmlJPxDDZZFC5tk2LCfqb19-WHsrOXQFBBzHXBxh2JEN5J-scuZIqKY2__kqmQQfwfJ5/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@7dc75be05cfb4652b0fcbcab99798c00",
+      "type": "video",
+      "title": "L18 | Java String Manipulation: String details, Mastering charAt() and Indexing",
+      "path": [
+        "Module 8: String",
+        "String",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "AyEUALWQ0Ps",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=AyEUALWQ0Ps"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@61e375632cb841feaacd2b3a83cff870",
+      "type": "video",
+      "title": "L19 | Java String Manipulation: Mastering ASCII Conversion",
+      "path": [
+        "Module 8: String",
+        "String",
+        "Lecture Video 2 (ASCII)"
+      ],
+      "base": "Lecture Video 2 (ASCII)",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "3SWThbWVRK0",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=3SWThbWVRK0"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@beeeed86a546464fb3a70b5817423390",
+      "type": "video",
+      "title": "L20 | Java String Manipulation: Mastering String Methods",
+      "path": [
+        "Module 8: String",
+        "String",
+        "Lecture Video 3 (String Methods)"
+      ],
+      "base": "Lecture Video 3 (String Methods)",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "gtBbVV9ct8Y",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=gtBbVV9ct8Y"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@0ccab9c1d2a4431ab845219df5dffc1b",
+      "type": "google-document",
+      "title": "Notes on String",
+      "path": [
+        "Module 8: String",
+        "Concise Note",
+        "Notes on String"
+      ],
+      "base": "Notes on String",
+      "files": [
+        "Module 08 String\\Concise Note\\9_String.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1TM8l9c4UqJiuiKwZzOnN7PaVbc61qvfS/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@42b89bd192e94a92a7c78258e4b90ea9",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 8: String",
+        "Slide",
+        "String"
+      ],
+      "base": "String",
+      "files": [
+        "Module 08 String\\Slide\\String.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vQgXB7fOiLR_zQj4lGnb2FZKffUi9HwGvdY3kxDZONKlI-76g9yNcKIPDuwYJ0kXH_s_arL6feq7yKY/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@977aaf45fb23485db99775d0a91ad2b5",
+      "type": "video",
+      "title": "L21 | Java Arrays: Initializing, Iterating and Accessing Elements Explained",
+      "path": [
+        "Module 9: Array",
+        "Array",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "GXFWu0Y6RxE",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=GXFWu0Y6RxE"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@8512ae94f543427894e1781990bdb4f7",
+      "type": "video",
+      "title": "L22 | Java Arrays: Understanding Array Memory Location and Pass by Reference",
+      "path": [
+        "Module 9: Array",
+        "Array",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "WLZxw50ODkc",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=WLZxw50ODkc"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@84b072a8a3fd48e0a52d922c40780fda",
+      "type": "video",
+      "title": "Exercise | CSE110 Tracing | Array Tracing | Reference Passing | Java",
+      "path": [
+        "Module 9: Array",
+        "Array",
+        "Lecture Video 3"
+      ],
+      "base": "Lecture Video 3",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "lxfa9ZCoRGE",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=lxfa9ZCoRGE"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@8aa5f64f008f44e9b9a98e1b6ffc147c",
+      "type": "video",
+      "title": "Function - Variable Scoping (local, global, nonlocal)",
+      "path": [
+        "Module 9: Array",
+        "Sorting",
+        "Function Variable Scoping"
+      ],
+      "base": "Function - Variable Scoping (local, global, nonlocal)",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "YIBzZXgEQMo",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=YIBzZXgEQMo"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@fcd32b2d5fec4b00a2de39fa96f5988d",
+      "type": "video",
+      "title": "L22 | Python | Function | Part 3 | Variable Scoping || Local, Global, Nonlocal | Bangla",
+      "path": [
+        "Module 9: Array",
+        "Sorting",
+        "Function | Variable Scoping | Local, Global, Nonlocal | Bangla"
+      ],
+      "base": "Function Variable Scoping Local, Global, Nonlocal Bangla",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "DpKgJpaaoNk",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=DpKgJpaaoNk"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@0350d6cd90cf45618e360b3fe28b7380",
+      "type": "google-document",
+      "title": "Note",
+      "path": [
+        "Module 9: Array",
+        "Concise Notes",
+        "Notes on Array"
+      ],
+      "base": "Notes on Array",
+      "files": [
+        "Module 09 Array\\Concise Notes\\10_Array.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1vJY1qpt9wrh_2B3ir4FZYVt0TCeN1ppq/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@6e669b4e6ae54b7c9bf545bceeec6e1a",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 9: Array",
+        "Slide",
+        "Array"
+      ],
+      "base": "Array",
+      "files": [
+        "Module 09 Array\\Slide\\Array.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vT-_JBFVoiWflqEYMcVsAq2Tw5OTjZfsWdzb_qsLgcLRGtDxGrZlPmUVdYPEFmUVXPY7KYTvNB6_Ip9/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@104f239f7fac449d8f2192a74f9581e4",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 9: Array",
+        "Slide",
+        "Sorting"
+      ],
+      "base": "Sorting",
+      "files": [
+        "Module 09 Array\\Slide\\Sorting.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vSEj-C69RAXz2wXH0OkUTFjb-9n_8-S-9jnfF5bgYoQVqwH0uXg6FJCVlr5aI7ZxGfDrAc2orUtNMgQ/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@2c8b2ba31515488284be79b20104745d",
+      "type": "video",
+      "title": "L25 | Mastering Java Methods: How to Create and Use Them",
+      "path": [
+        "Module 10: Method",
+        "Method",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "l-_bl6eUOjo",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=l-_bl6eUOjo"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@81961d407cc14513b1a2b865b1becf26",
+      "type": "video",
+      "title": "L26 | Problem Solving in Java using a Method: Find Even Numbers in an Array",
+      "path": [
+        "Module 10: Method",
+        "Method",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "dwYLLSRibrc",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=dwYLLSRibrc"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@3d62985a2cf849aabeedb54a1d0ab248",
+      "type": "video",
+      "title": "L27 | Mastering Java Methods: Different Return Types and Parameters Explained",
+      "path": [
+        "Module 10: Method",
+        "Method",
+        "Lecture Video 3 (Return)"
+      ],
+      "base": "Lecture Video 3 (Return)",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "h5963Eku2Ts",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=h5963Eku2Ts"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@f21fed9986214dda900107663f81c8cf",
+      "type": "video",
+      "title": "L28 | Mastering Java Methods: Calling Methods Within Methods",
+      "path": [
+        "Module 10: Method",
+        "Method",
+        "Lecture Video 4"
+      ],
+      "base": "Lecture Video 4",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "2yrtDXrgbN4",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=2yrtDXrgbN4"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@ef6b455563c84189b92d95f03628074b",
+      "type": "google-document",
+      "title": "Notes",
+      "path": [
+        "Module 10: Method",
+        "Concise Note",
+        "Notes on Method"
+      ],
+      "base": "Notes on Method",
+      "files": [
+        "Module 10 Method\\Concise Note\\12_Methods.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1BbVD252decKG1LEluseWpg8zncXYB8_T/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@d15cdc078eb64a468b5d8e76e061ce07",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 10: Method",
+        "Slide",
+        "Method"
+      ],
+      "base": "Method",
+      "files": [
+        "Module 10 Method\\Slide\\Method.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vTAXyfvuYs7ZNy-lEVDB6M6llxZcpJYebNARLBPqrstl2JTesfiFomAlEd0gziNRtJa9bzroDxNXNNp/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@e119dfbb1a3540cfb658ecad0a62e1d1",
+      "type": "video",
+      "title": "L29 | Mastering Recursion in Java: Recursion Made Simple",
+      "path": [
+        "Module 11: Recursive Method",
+        "Recursive Method",
+        "Lecture Video 1"
+      ],
+      "base": "Lecture Video 1",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "quKkz-SoBJY",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=quKkz-SoBJY"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@30fd385bc71f4034b1d8b1e90b9c3cbf",
+      "type": "video",
+      "title": "L30 | Problem Solving in Java: Finding Factorial Using Recursion",
+      "path": [
+        "Module 11: Recursive Method",
+        "Recursive Method",
+        "Lecture Video 2"
+      ],
+      "base": "Lecture Video 2",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "Vsl5QfRxS7w",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=Vsl5QfRxS7w"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@video+block@66e3f0a5f7a948fbab0a084d74b72c68",
+      "type": "video",
+      "title": "L31 | Problem Solving in Java: Reverse Integer Using Recursion",
+      "path": [
+        "Module 11: Recursive Method",
+        "Recursive Method",
+        "Lecture Video 3"
+      ],
+      "base": "Lecture Video 3",
+      "files": [],
+      "links": [],
+      "videos": [
+        {
+          "youtube_id": "xOG4d5o_G-4",
+          "quality": "1.00",
+          "url": "https://www.youtube.com/watch?v=xOG4d5o_G-4"
+        }
+      ]
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@ae070689777a43e28bd2989a96cea5c3",
+      "type": "google-document",
+      "title": "Notes",
+      "path": [
+        "Module 11: Recursive Method",
+        "Concise Notes",
+        "Notes"
+      ],
+      "base": "Notes",
+      "files": [
+        "Module 11 Recursive Method\\Concise Notes\\13_Recursion.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://drive.google.com/file/d/1Qu27UqkC-LWjI_4P9tzydQtB5G8GK3RV/preview"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "block-v1:buX+CSE110+2026_Fall+type@google-document+block@36603e98559c4091a647b524e22e9451",
+      "type": "google-document",
+      "title": "Slide",
+      "path": [
+        "Module 11: Recursive Method",
+        "Slide",
+        "Recursive Method"
+      ],
+      "base": "Recursive Method",
+      "files": [
+        "Module 11 Recursive Method\\Slide\\Recursive Method.pdf"
+      ],
+      "links": [
+        {
+          "attr": "source",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vS7ySIRoVf8Kv65s6iiwZb_tVkWKVVKqwadBaXDTZOo6WL0YwBy_ADwZ1rVGpiNBS8QpeTINt2wOsB7/embed?start=false&loop=false&delayms=3000"
+        }
+      ],
+      "videos": []
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://docs.google.com/spreadsheets/d/1HhMoEG1fOBtpfnlFVr74m1uWmvIn8IE1YwHhwwQcMWM/edit?usp=sharing",
+      "local": "Important Links and Info\\Theory information [All Sections]\\CSE110TheoryInformationFall-26.xlsx",
+      "bytes": 27377,
+      "unit": "CSE110 Theory informations"
+    },
+    {
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTROY3z_60yhXfp7YHP2iUmPTcLJ2boXqQ6l1MMm5yC-kucCwmr1NFU1tmk6wKJ7cSyCnWHXOms3e16/pub?embedded=true",
+      "local": "Module 01 Flowchart\\Introduction to CSE110\\CSE110 Course Outline.pdf",
+      "bytes": 159547,
+      "unit": "CSE110 Course Outline"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vQK8TeT0AVd4CUUW6bDAD8h6SEyeCU5dq1WI0EFaMjOYC8lDYMKcwdZREVLmG07FM7Y7BtOQESbmBkx/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 01 Flowchart\\Slide\\Flowchart.pdf",
+      "bytes": 1158845,
+      "unit": "Flowchart"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1RDUyax9QCe9sEox0bWDAaNyxzA3eXIhX/preview",
+      "local": "Module 01 Flowchart\\Concise Notes\\1_Flowchart_Construction.pdf",
+      "bytes": 543692,
+      "unit": "Flowchart"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vSQ-OVkJ2xFj2UPvfQ3VwRpxnzHASXXweNMjvVx-_4oUBg1SlSSjrHawbLzRpdlr161H_-2SMj99wGK/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 02 Variables & Data types\\Slide\\Variable, Data type.pdf",
+      "bytes": 1002862,
+      "unit": "Variable, Data type"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vQXBIRlXmzE0juD5-8rq8LDmdNelQQwOLscJ6H-UW7Y0l5g3N8u1B8bm6dBqrP3n5zbz8p4PO8X55FB/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 02 Variables & Data types\\Slide\\Intro to Java.pdf",
+      "bytes": 1690893,
+      "unit": "Intro to Java"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1jGDIzDqni4yHp30DzT7qKTjYKqarMw0u/preview",
+      "local": "Module 02 Variables & Data types\\Concise Notes\\2_Variables_and_Datatypes.pdf",
+      "bytes": 480011,
+      "unit": "Variable, Data type"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1vTqT24YdyybQZUq1VOPPRyZYXz9XH45e/preview",
+      "local": "Module 02 Variables & Data types\\Concise Notes\\4_Intro_to_Java.pdf",
+      "bytes": 242729,
+      "unit": "Intro to Java"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1lOyE3mhcICQ32Bq6Rj_34aBefz9Pf_uq/preview",
+      "local": "Module 03 Operators\\Concise Notes\\3_Operators.pdf",
+      "bytes": 304738,
+      "unit": "Operators"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vQ3ff6S3D-6qmCppqxVH4YRKd9iOHwu4V1S1YRCIB2YO0hbHvJAIa3VbCVsqLz6AD3lVzoNM8wFi5ve/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 03 Operators\\Slide\\Operators.pdf",
+      "bytes": 1572158,
+      "unit": "Operators"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1CwrsnBLJ10zMwSPleiikEeRCH7xao1r8/preview",
+      "local": "Module 04 User Input & Errors in Java\\Concise Notes\\5_User_Input.pdf",
+      "bytes": 185886,
+      "unit": "User Input"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1OU-5ac1jx6j5vOLhtS137N2osVBC-Ehl/preview",
+      "local": "Module 04 User Input & Errors in Java\\Concise Notes\\6_Understanding_Errors.pdf",
+      "bytes": 138897,
+      "unit": "Errors in Java"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vTsMNbETdJuytrRJx_E7xK1vvOoPfwf5MzTyd6kK_tYdeseDILDQ_ttmmQNf69M3Cm4jBgZtYrRu2sB/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 04 User Input & Errors in Java\\Slide\\User Input.pdf",
+      "bytes": 1023113,
+      "unit": "User Input"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vRvRrsPLFxq5YyK7_p72ZHF_1at82GBtWiOGe27jBfyMMeiddlgFQKzA1g08QmHaupYg3-bZSCiyyNn/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 04 User Input & Errors in Java\\Slide\\Errors in Java.pdf",
+      "bytes": 823313,
+      "unit": "Errors in Java"
+    },
+    {
+      "url": "https://drive.google.com/file/d/14-EYAR841sfVJrXWnlAI2qx6zTJ2IYu7/preview",
+      "local": "Module 05 Branching\\Concise Notes\\7_Decision_Making.pdf",
+      "bytes": 1118530,
+      "unit": "Branching"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vTH5IhXJN5ffoVZ1YPokvfSn7IlScsYVFaJvB0fQTvv9bFLHpGB-EN43Se9QwnscH6nGepfvlf0d_TX/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 05 Branching\\Slide\\Branching.pdf",
+      "bytes": 1504900,
+      "unit": "Branching"
+    },
+    {
+      "url": "https://drive.google.com/file/d/18dtnfS3F19Mv8oywwha0Pi279UV3PS_6/preview",
+      "local": "Module 06 Iterations\\Concise Notes\\8_Loops.pdf",
+      "bytes": 485648,
+      "unit": "Iteration"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vQHSdDDS_iQqCI0loWFB2uC5HuyxpUSlIrMtorvwC5ET6WZPhtSNH3xmiuXaAHYBhCKndWPdx1Q3ZUC/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 06 Iterations\\Slide\\While.pdf",
+      "bytes": 853333,
+      "unit": "While"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vSR1xYPUuFeF5fvZaMyfU7f5Itrq52jVqgtNiU1A47Jfl7suxYyvOJU3xrxsElI8IJj60gWN_LFobpk/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 06 Iterations\\Slide\\For.pdf",
+      "bytes": 594286,
+      "unit": "For"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vRqiYVa94EiFyoBR7UOtaHorQ2RWYUbVQRQMWXmUS_xygA8ryysLl6_HLNX7WDaqPC5YQdUcyRmJiIm/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 06 Iterations\\Slide\\Nested Loop.pdf",
+      "bytes": 3317617,
+      "unit": "Nested Loop"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vQ_EX55fRQiwmlJPxDDZZFC5tk2LCfqb19-WHsrOXQFBBzHXBxh2JEN5J-scuZIqKY2__kqmQQfwfJ5/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 06 Iterations\\Slide\\Break, Continue.pdf",
+      "bytes": 533284,
+      "unit": "Break, Continue"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1TM8l9c4UqJiuiKwZzOnN7PaVbc61qvfS/preview",
+      "local": "Module 08 String\\Concise Note\\9_String.pdf",
+      "bytes": 704006,
+      "unit": "Notes on String"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vQgXB7fOiLR_zQj4lGnb2FZKffUi9HwGvdY3kxDZONKlI-76g9yNcKIPDuwYJ0kXH_s_arL6feq7yKY/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 08 String\\Slide\\String.pdf",
+      "bytes": 1732539,
+      "unit": "String"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1vJY1qpt9wrh_2B3ir4FZYVt0TCeN1ppq/preview",
+      "local": "Module 09 Array\\Concise Notes\\10_Array.pdf",
+      "bytes": 955293,
+      "unit": "Notes on Array"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vT-_JBFVoiWflqEYMcVsAq2Tw5OTjZfsWdzb_qsLgcLRGtDxGrZlPmUVdYPEFmUVXPY7KYTvNB6_Ip9/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 09 Array\\Slide\\Array.pdf",
+      "bytes": 1327947,
+      "unit": "Array"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vSEj-C69RAXz2wXH0OkUTFjb-9n_8-S-9jnfF5bgYoQVqwH0uXg6FJCVlr5aI7ZxGfDrAc2orUtNMgQ/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 09 Array\\Slide\\Sorting.pdf",
+      "bytes": 954721,
+      "unit": "Sorting"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1BbVD252decKG1LEluseWpg8zncXYB8_T/preview",
+      "local": "Module 10 Method\\Concise Note\\12_Methods.pdf",
+      "bytes": 647917,
+      "unit": "Notes on Method"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vTAXyfvuYs7ZNy-lEVDB6M6llxZcpJYebNARLBPqrstl2JTesfiFomAlEd0gziNRtJa9bzroDxNXNNp/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 10 Method\\Slide\\Method.pdf",
+      "bytes": 1997529,
+      "unit": "Method"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1Qu27UqkC-LWjI_4P9tzydQtB5G8GK3RV/preview",
+      "local": "Module 11 Recursive Method\\Concise Notes\\13_Recursion.pdf",
+      "bytes": 869654,
+      "unit": "Notes"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/e/2PACX-1vS7ySIRoVf8Kv65s6iiwZb_tVkWKVVKqwadBaXDTZOo6WL0YwBy_ADwZ1rVGpiNBS8QpeTINt2wOsB7/embed?start=false&loop=false&delayms=3000",
+      "local": "Module 11 Recursive Method\\Slide\\Recursive Method.pdf",
+      "bytes": 1949907,
+      "unit": "Recursive Method"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
     "title": "CSE110 Student — BRAC University",
     "learning_style": "Visual learner, spoon-fed, real-world analogies, interactive diagrams",
     "started_date": "2026-10-05",
-    "last_active": "2026-10-07"
+    "last_active": "2026-10-31"
   },
   "current_position": {
     "phase_id": "module_2",
@@ -33,7 +33,7 @@
       "title": "Introduction to Java & Your First Program",
       "phase_id": "module_1",
       "completed_at": "2026-10-07",
-      "key_takeaway": "Mustakim ran HelloWorld in DrJava, edited println to own name, mastered class=file rule and main=START. Knows javac proofreader -> java robot."
+      "key_takeaway": "Mustakim ran HelloWorld in DrJava, edited println to own name, mastered class=file rule and main=START. Knows javac proofreader -> java robot. Backfill (roadmap v4 delta, 2026-10-31) passed: print vs println, comments, blocks, keywords/case-sensitivity. Q5 program verified."
     },
     {
       "id": "M2_L1",
@@ -50,12 +50,14 @@
     "Flowchart shapes: Oval, Rectangle, Diamond, Parallelogram"
   ],
   "knowledge_gaps": [],
-  "notes_and_reflections": [],
+  "notes_and_reflections": [
+    "2026-10-31 M1_L3 backfill test: 4 questions + 1 write-code, passed. First attempt on println-newline semantics was inverted (needed 2 tries); keyword/case-sensitivity went 3/5 then clean 3/3 after re-teaching. Weak-then-fixed: println newline rule, exact keyword matching."
+  ],
   "stats": {
     "total_phases": 12,
-    "total_lessons": 25,
+    "total_lessons": 39,
     "completed_lessons_count": 4,
     "exercises_passed": 0,
-    "overall_progress_percent": 16
+    "overall_progress_percent": 10.3
   }
 }

@@ -29,3 +29,7 @@ __pycache__/
 
 # Large reference PDFs - too big for GitHub (keep locally only)
 refs/*.pdf
+
+# buX scraper session cookie & cache (never commit)
+tools/.bux_cookie
+tools/.bux_cache/

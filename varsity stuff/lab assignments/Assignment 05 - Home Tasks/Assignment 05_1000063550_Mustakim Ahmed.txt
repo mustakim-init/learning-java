@@ -1,0 +1,186 @@
+//Task 1
+import java.util.Scanner;
+
+public class HomeTask1 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Message: ");
+        String s = sc.nextLine();
+        int pin = 0;
+
+        for (int i = 0; i < s.length() - 1; i++) {
+            char a = s.charAt(i);
+            char b = s.charAt(i + 1);
+
+            if (a >= '0' && a <= '9' && b >= '0' && b <= '9') {
+                int value = (a - '0') * 10 + (b - '0');
+
+                if (value > pin) {
+                    pin = value;
+                }
+            }
+        }
+
+        System.out.println("2-Digit PIN: " + pin);
+    }
+}
+
+
+//Task 2
+import java.util.Scanner;
+
+public class HomeTask2 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+
+        String result = "";
+        int j = s.length() - 1;
+
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' || c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U') {
+                
+                while (j >= 0) {
+                    char r = s.charAt(j);
+
+                    if (r == 'a' || r == 'e' || r == 'i' || r == 'o' || r == 'u' || r == 'A' || r == 'E' || r == 'I' || r == 'O' || r == 'U') {
+                        break;
+                    }
+                    j--;
+                }
+
+                result = result + s.charAt(j);
+                j--;
+            } else {
+                
+                result = result + c;
+            }
+        }
+
+        System.out.println(result);
+    }
+}
+
+
+//Task 3
+import java.util.Scanner;
+
+public class HomeTask3 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Names of the spells:");
+
+        String largest = "";
+        int power = 0;
+
+        while (sc.hasNext()) {
+            String word = sc.next();
+
+            
+            if (word.length() == 4 && word.charAt(0) == 's' && word.charAt(1) == 't' && word.charAt(2) == 'o' && word.charAt(3) == 'p') {
+                break;
+            }
+
+            String clean = "";
+            int score = 0;
+
+            for (int i = 0; i < word.length(); i++) {
+                char c = word.charAt(i);
+                
+                if (c >= 'a' && c <= 'z') {
+                    c = (char) (c - 32);
+                }
+
+                if (c >= 'A' && c <= 'Z') {
+                    clean = clean + c;
+                    score = score + c;
+                }
+            }
+
+            
+            if (clean.length() > largest.length()) {
+                largest = clean;
+                power = score;
+            }
+        }
+
+        System.out.println("Largest Spell : " + largest);
+        System.out.println("Power Level : " + power);
+    }
+}
+
+
+//Task 4
+import java.util.Scanner;
+
+public class HomeTask4 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Fan Message: ");
+        String s = sc.nextLine().toLowerCase();
+
+        int madrid = 0;
+        int bayern = 0;
+
+        for (int i = 0; i + 6 <= s.length(); i++) {
+            
+            String word = s.substring(i, i + 6);
+
+            if (word.equals("madrid")) {
+                madrid++;
+            } else if (word.equals("bayern")) {
+                bayern++;
+            }
+        }
+
+        if (madrid > bayern) {
+            System.out.println("Madrid Supporter");
+        } else if (bayern > madrid) {
+            System.out.println("Bayern Supporter");
+        } else {
+            System.out.println("Neutral");
+        }
+
+        if (s.contains("close")) {
+            System.out.println("Fan expect a close match");
+        } else if (s.contains("destroy")) {
+            System.out.println("Fan expects a dominating victory!");
+        } else {
+            System.out.println("Hard to read the fan sentiment");
+        }
+    }
+}
+
+
+//Task 5
+import java.util.Scanner;
+
+public class HomeTask5 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+
+        int i = s.length() - 1;
+
+        
+        while (i >= 0 && s.charAt(i) == ' ') {
+            i--;
+        }
+        
+        int count = 0;
+
+        while (i >= 0 && s.charAt(i) != ' ') {
+            count++;
+            i--;
+        }
+
+        System.out.println(count);
+    }
+}
