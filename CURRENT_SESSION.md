@@ -5,9 +5,14 @@
 
 ### 📍 Current Position
 - **Course:** CSE110: Programming Language I (BRAC University)
-- **Current Module:** Module 2: Variables & Data Types
-- **Current Lesson:** `M2_L2` — Data Types: The Shape of the Box Matters
-- **Status:** Ready to start M2_L2! M2_L1 completed!
+- **Current Module:** Module 7: Nested Loops, break, continue
+- **Current Lesson:** `M7_L1` — Nested Loops
+- **Status:** Needs review — student learned through basic iterations (Modules 2–6) and can solve basic loop problems, but nested loops are not yet understood.
+
+### 🧭 Student Self-Report (2026-12-22)
+- Learned up to **Module 6: Loops (iterations)**; can solve basic problems through iterations.
+- **Module 7 Nested Loops** is complicated and was not understood properly. Re-teach from the inner-loop/outer-loop basics before moving to `break`/`continue`.
+- Progress was updated with `self_reported: true` for M2_L2–M6_L3; no tutor mastery tests have been run for those lessons yet.
 
 ---
 
@@ -67,10 +72,10 @@
 - Student hand-draws these onto A4 from the PNG/PDF guides.
 
 ### 🎯 Exact Next Action for ANY AI Agent
-1. New master prompt active (lesson loop: Orient -> Teach cards -> Consolidate -> Test -> Review). M2_L1 stays completed (concepts demonstrated hands-on); apply the full loop from M2_L2 onward.
-2. Start **M2_L2: Data Types** with Phase A (Orient): goal + terms + one review question.
-3. Course cuts: `refs/md/course/variables.cr.md`, `variables.hf.md`, `variables.li.md`. Answer key fixed: HF p.52 exercise legal = 3,4,5,6,8,9,10.
-4. M1_L3 backfill (roadmap v4.0.0 delta) DONE 2026-10-31: 4 cards + 5-question test passed (one lost try on println-newline semantics; keyword/case re-test clean 3/3). progress.json + PROGRESS.md synced. NEXT: start M2_L2 Data Types (Phase A Orient) per v4 roadmap.
+1. Start with **M7_L1: Nested Loops** using the full lesson loop (Orient -> Teach cards -> Consolidate -> Test -> Review), assuming only basic `while`/`for` loops are solid.
+2. Use a simple analogy (clock: minute hand completes one full round per hour) and a trace table showing outer loop step 1 -> inner loop runs fully, then outer step 2 -> inner loop resets and runs fully again.
+3. Do not move to `break`/`continue` (M7_L2) until M7_L1 is understood; then continue to Module 8.
+4. Earlier lessons M2_L2–M6_L3 are marked completed from student self-report only; if gaps appear during review, re-teach those specific cards.
 
 ### 📝 Assignment Support — Assignment 05 String Home Tasks (2026-12-15)
 - Source: `varsity stuff/lab assignments/Assignment 05- String.docx` (+ `.md`); only Home Tasks need submission (5 coding + 2 tracing).

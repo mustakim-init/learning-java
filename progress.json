@@ -4,14 +4,14 @@
     "title": "CSE110 Student — BRAC University",
     "learning_style": "Visual learner, spoon-fed, real-world analogies, interactive diagrams",
     "started_date": "2026-10-05",
-    "last_active": "2026-10-31"
+    "last_active": "2026-12-22"
   },
   "current_position": {
-    "phase_id": "module_2",
-    "phase_name": "Module 2: Variables & Data Types",
-    "lesson_id": "M2_L2",
-    "lesson_title": "Data Types: The Shape of the Box Matters",
-    "status": "ready_to_start",
+    "phase_id": "module_7",
+    "phase_name": "Module 7: Nested Loops, break, continue",
+    "lesson_id": "M7_L1",
+    "lesson_title": "Nested Loops",
+    "status": "needs_review",
     "active_exercise_id": null
   },
   "completed_lessons": [
@@ -41,6 +41,110 @@
       "phase_id": "module_2",
       "completed_at": "2026-10-07",
       "key_takeaway": "Declared/initialized/reassigned int age (17->18), mastered identifier rules: no leading digit, no keywords. Verified with DrJava errors."
+    },
+    {
+      "id": "M2_L2",
+      "title": "Primitive Data Types and Literals",
+      "phase_id": "module_2",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered primitive types and literals; no tutor mastery test run yet."
+    },
+    {
+      "id": "M2_L3",
+      "title": "Named Constants and Type Conversion",
+      "phase_id": "module_2",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered constants and type conversion; no tutor mastery test run yet."
+    },
+    {
+      "id": "M2_L4",
+      "title": "Understanding Errors: Syntax, Runtime, Logic",
+      "phase_id": "module_2",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered syntax/runtime/logic errors; no tutor mastery test run yet."
+    },
+    {
+      "id": "M3_L1",
+      "title": "Arithmetic and Assignment Operators",
+      "phase_id": "module_3",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): can solve basic problems using arithmetic/assignment operators."
+    },
+    {
+      "id": "M3_L2",
+      "title": "Relational and Logical Operators",
+      "phase_id": "module_3",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered relational and logical operators."
+    },
+    {
+      "id": "M3_L3",
+      "title": "Precedence, Associativity, and the Conditional Operator",
+      "phase_id": "module_3",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered precedence and conditional operator."
+    },
+    {
+      "id": "M4_L1",
+      "title": "Scanner: Reading Input",
+      "phase_id": "module_4",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): can read user input with Scanner."
+    },
+    {
+      "id": "M4_L2",
+      "title": "Mini-Project: Interactive Calculator and Converters",
+      "phase_id": "module_4",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): can solve basic straight-line input/process/output problems."
+    },
+    {
+      "id": "M5_L1",
+      "title": "if and if-else",
+      "phase_id": "module_5",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): can solve basic problems using if/else."
+    },
+    {
+      "id": "M5_L2",
+      "title": "Nested if and Multi-Way if-else",
+      "phase_id": "module_5",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered multi-way if-else."
+    },
+    {
+      "id": "M6_L1",
+      "title": "while Loops and Loop Design",
+      "phase_id": "module_6",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): can solve basic iteration problems with while loops."
+    },
+    {
+      "id": "M6_L2",
+      "title": "do-while Loops",
+      "phase_id": "module_6",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): covered do-while loops."
+    },
+    {
+      "id": "M6_L3",
+      "title": "for Loops",
+      "phase_id": "module_6",
+      "completed_at": "2026-12-22",
+      "self_reported": true,
+      "key_takeaway": "Self-reported prior learning (2026-12-22): can solve basic iteration problems with for loops."
     }
   ],
   "exercise_history": [],
@@ -49,15 +153,18 @@
     "Flowchart purpose (planning before code)",
     "Flowchart shapes: Oval, Rectangle, Diamond, Parallelogram"
   ],
-  "knowledge_gaps": [],
+  "knowledge_gaps": [
+    "Nested loops (M7_L1): does not yet understand how the inner loop runs completely for each outer-loop step; finds nested iteration complicated."
+  ],
   "notes_and_reflections": [
-    "2026-10-31 M1_L3 backfill test: 4 questions + 1 write-code, passed. First attempt on println-newline semantics was inverted (needed 2 tries); keyword/case-sensitivity went 3/5 then clean 3/3 after re-teaching. Weak-then-fixed: println newline rule, exact keyword matching."
+    "2026-10-31 M1_L3 backfill test: 4 questions + 1 write-code, passed. First attempt on println-newline semantics was inverted (needed 2 tries); keyword/case-sensitivity went 3/5 then clean 3/3 after re-teaching. Weak-then-fixed: println newline rule, exact keyword matching.",
+    "2026-12-22 Student self-report: learned through iterations (Modules 2-6) and can solve basic problems up to loops. Nested loops (Module 7) are not understood well and need to be re-taught from the basics. Progress updated to reflect this; no mastery tests were run for Modules 2-6 yet."
   ],
   "stats": {
     "total_phases": 12,
     "total_lessons": 39,
-    "completed_lessons_count": 4,
+    "completed_lessons_count": 17,
     "exercises_passed": 0,
-    "overall_progress_percent": 10.3
+    "overall_progress_percent": 43.6
   }
 }
